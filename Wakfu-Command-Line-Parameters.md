@@ -1,5 +1,3 @@
-# Wakfu Command Line Parameters
-
 Argument, aliases                              | Description
 :--------------------------------------------- | :-------------
 ```-c, --config-file-path```                   | _Configuration file path_
