@@ -7,7 +7,7 @@ Argument, aliases                              | Description
 ```-C, --country```                            | _Country code for session_
 ```--install-folder```                         | _Local path of installation_
 ```--updater-service-port```                   | _Port to use for communication with updater_
-```--update-state```                           | _Initial update state (updating, uptodate) to consider_
+```--update-state```                           | _Initial update state (values: updating, uptodate) to consider_
 ```-P, --active-profiler```                    | _Active profiler_
 ```-T, --particle-light-debug```               | _Active debugging of particle and light_
 ```-R, --render-tree-debug```                  | _Active debugging of render tree_
