@@ -4,6 +4,8 @@
 
 [Wakfu Steam version vs Standard version](https://github.com/DreamSworK/Wakfu-Mod-Installer/wiki/Steam-vs-Standard-version)
 
+[How to disable a mod?](https://github.com/DreamSworK/Wakfu-Mod-Installer/wiki/How-to-disable-a-mod%3F)
+
 [Wakfu Command Line](https://github.com/DreamSworK/Wakfu-Mod-Installer/wiki/Wakfu-Command-Line)
 
 [Wakfu Mod Installer](https://github.com/DreamSworK/Wakfu-Mod-Installer/blob/master/README.md)
