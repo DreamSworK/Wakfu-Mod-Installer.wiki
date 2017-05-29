@@ -4,4 +4,6 @@
 
 [Wakfu Command Line](https://github.com/DreamSworK/Wakfu-Mod-Installer/wiki/Wakfu-Command-Line)
 
+[Steam vs Standard version](https://github.com/DreamSworK/Wakfu-Mod-Installer/wiki/Steam-vs-Standard-version)
+
 [Wakfu Mod Installer](https://github.com/DreamSworK/Wakfu-Mod-Installer/blob/master/README.md)
